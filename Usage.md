@@ -1,4 +1,3 @@
-## Usage
 The plugin is available via Maven Central. Please refer to the badge on the homepage for the latest version. Global usage can be configured as follows:
 
 1. Ensure that there is a `Dockerfile` places in the module's root directory
